@@ -1,1 +1,6 @@
-{"team": "", "engine": "", "opt": "", "set": ""}
+{
+  "team": "hv2a202603722",
+  "engine": "qd-int8",
+  "opt": "",
+  "set": "ef=64"
+}
